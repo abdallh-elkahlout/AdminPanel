@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@custom-variants dark(&:where([data-theme="dark"], [data-theme="dark"] *));
+@theme{
+    --font-display: 'Inter', 'sans-serif'
+    --color-primary: #463581;
+    --color-backgroundDark: #140f19;
+}
